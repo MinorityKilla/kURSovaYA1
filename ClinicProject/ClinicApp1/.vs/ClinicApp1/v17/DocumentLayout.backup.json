@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\testdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\testdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\confirmappointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\confirmappointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\authform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\authform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|c:\\users\\pavel\\desktop\\clinicproject-main\\clinicproject\\clinicapp1\\clinicapp1\\codes\\appointmentsuccessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C523FD6-226A-4287-9ECE-2C8A6717A768}|ClinicApp1\\ClinicApp1.csproj|solutionrelative:clinicapp1\\codes\\appointmentsuccessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConfirmAppointmentForm.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\ConfirmAppointmentForm.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\ConfirmAppointmentForm.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\ConfirmAppointmentForm.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\ConfirmAppointmentForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:25:34.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthForm.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\AuthForm.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\AuthForm.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\AuthForm.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\AuthForm.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:25:29.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppointmentSuccessForm.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\AppointmentSuccessForm.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\AppointmentSuccessForm.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\AppointmentSuccessForm.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\AppointmentSuccessForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:25:25.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\Form1.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\Form1.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\Form1.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:25:17.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\MainForm.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\MainForm.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\MainForm.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\MainForm.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:25:14.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestDB.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\TestDB.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\TestDB.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\TestDB.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\TestDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:23:55.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\Form1.Designer.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\Form1.Designer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:23:51.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\Program.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\Program.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:47:09.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataBaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\DataBaseHelper.cs",
+              "RelativeDocumentMoniker": "ClinicApp1\\codes\\DataBaseHelper.cs",
+              "ToolTip": "C:\\Users\\pavel\\Desktop\\ClinicProject-main\\ClinicProject\\ClinicApp1\\ClinicApp1\\codes\\DataBaseHelper.cs",
+              "RelativeToolTip": "ClinicApp1\\codes\\DataBaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:46:44.231Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
